@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cult of the Lamb - Mods en Vivo</title>
+  <style>
+    body { background: #120d0d; color: #f4e8d1; font-family: sans-serif; display: flex; justify-content: center; padding: 30px 15px; }
+    .card { background: #1e1515; border: 2px solid #c92a2a; border-radius: 12px; max-width: 450px; width: 100%; padding: 24px; }
+    h1 { color: #ff4d4d; font-size: 1.4rem; margin-top: 0; text-align: center; }
+    .status { text-align: center; padding: 8px; border-radius: 6px; font-weight: bold; margin-bottom: 18px; }
+    .online { background: rgba(43, 138, 62, 0.25); color: #69db7c; border: 1px solid #2b8a3e; }
+    .offline { background: rgba(134, 142, 150, 0.2); color: #adb5bd; border: 1px solid #495057; }
+    ul { list-style: none; padding: 0; margin: 0; }
+    li { background: #291d1d; margin: 6px 0; padding: 10px 14px; border-left: 4px solid #c92a2a; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🐑 Alabado sea el Cordero</h1>
+    <div id="estado" class="status offline">Cargando estado...</div>
+    <ul id="lista-mods"></ul>
+  </div>
+  <script>
+    async function cargarMods() {
+      try {
+        const res = await fetch('./status.json?t=' + Date.now());
+        const data = await res.json();
+        const estadoEl = document.getElementById('estado');
+        const listaEl = document.getElementById('lista-mods');
+        if (data.jugando) {
+          estadoEl.className = 'status online';
+          estadoEl.textContent = `🟢 Jugando ahora (${data.totalMods} mods activos)`;
+        } else {
+          estadoEl.className = 'status offline';
+          estadoEl.textContent = '⚫ Desconectado (Última sesión)';
+        }
+        listaEl.innerHTML = data.mods.map(mod => `<li>⚔️ ${mod}</li>`).join('');
+      } catch (e) {
+        document.getElementById('estado').textContent = 'Aún no hay sesión registrada.';
+      }
+    }
+    cargarMods();
+    setInterval(cargarMods, 30000);
+  </script>
+</body>
+</html>
