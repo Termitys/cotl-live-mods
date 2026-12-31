@@ -1,6 +1,6 @@
 {
-  "jugando": false,
-  "totalMods": 8,
+  "jugando": true,
+  "totalMods": 7,
   "mods": [
     {
       "nombre": "BishopsUniqueTraits",
@@ -29,13 +29,6 @@
       "descripcion": "Turns the Gem Tree into a follower trait manager for directly adding and removing follower traits.",
       "url": "https://thunderstore.io/c/cult-of-the-lamb/p/cotl/FollowerTraitTree/",
       "readme": "# Follower Trait Tree\n\nFollower Trait Tree turns the Gem Tree into a dedicated follower trait management station in Cult of the Lamb.\n\n## Features\n\n- Use the Gem Tree to manage follower traits directly\n- Select a follower and view their available traits\n- Add or remove traits through the custom trait-management interface\n- Designed to work with controller-friendly interaction\n\n## How to Use\n\n1. Approach the Gem Tree in your cult.\n2. Use its interaction prompt to open the follower trait manager.\n3. Select the follower you want to edit.\n4. Add or remove traits as desired.\n\n## Installation\n\n1. Install **BepInExPack for Cult of the Lamb**.\n2. Install this package with a Thunderstore-compatible mod manager, or extract it into your Cult of the Lamb game folder.\n3. Launch the game.\n\n## Notes\n\nThis mod changes the Gem Tree into a utility for direct follower trait management. Mods that also alter the Gem Tree or follower trait systems may conflict.\n"
-    },
-    {
-      "nombre": "PlayableBishops",
-      "version": "0.7.52",
-      "descripcion": "Play as the Bishops in Cult of the Lamb.",
-      "url": "https://thunderstore.io/c/cult-of-the-lamb/p/cotl/PlayableBishops/",
-      "readme": "# PlayableBishops\n\nPlay as the Bishops in **Cult of the Lamb**.\n\n## Included files\n\n- `manifest.json`\n- `README.md`\n- `icon.png`\n- `plugins/PlayableBishops.dll`\n\n## Installation\n\nInstall with Thunderstore Mod Manager or place the contents of this package into your game's BepInEx folder so that the DLL ends up at:\n\n`BepInEx/plugins/PlayableBishops.dll`\n"
     },
     {
       "nombre": "COTLMP 8 Player Expansion",
