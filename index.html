@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cult of the Lamb - My Mods!</title>
+  <title>Cult of the Lamb - Mods en Vivo</title>
+  <script src="https://jsdelivr.net"></script>
   <style>
     body { background: #120d0d; color: #f4e8d1; font-family: system-ui, sans-serif; display: flex; justify-content: center; padding: 30px 15px; margin: 0; }
     .card { background: #1e1515; border: 2px solid #c92a2a; border-radius: 12px; max-width: 600px; width: 100%; padding: 24px; box-shadow: 0 8px 30px rgba(0,0,0,0.6); }
@@ -21,13 +22,12 @@
     details { margin-top: 8px; background: #181010; padding: 8px 10px; border-radius: 5px; border: 1px solid #3a2828; }
     summary { cursor: pointer; font-size: 0.85rem; color: #ff8787; font-weight: bold; }
     .readme-body { font-size: 0.85rem; color: #ced4da; margin-top: 8px; line-height: 1.5; overflow-x: auto; }
-.readme-body h1, .readme-body h2, .readme-body h3 { color: #ff8787; font-size: 1rem; margin: 10px 0 5px 0; }
-.readme-body ul { padding-left: 20px; margin: 5px 0; }
-.readme-body code { background: #120d0d; padding: 2px 5px; border-radius: 4px; color: #ffa8a8; }
-.readme-body a { color: #ff6b6b; }
+    .readme-body h1, .readme-body h2, .readme-body h3 { color: #ff8787; font-size: 1rem; margin: 10px 0 5px 0; }
+    .readme-body ul { padding-left: 20px; margin: 5px 0; }
+    .readme-body code { background: #120d0d; padding: 2px 5px; border-radius: 4px; color: #ffa8a8; }
+    .readme-body a { color: #ff6b6b; }
   </style>
 </head>
-  <script src="https://jsdelivr.net"></script>
 <body>
   <div class="card">
     <h1>🐑 Alabado sea el Cordero</h1>
@@ -36,6 +36,24 @@
   </div>
 
   <script>
+        function renderizarReadme(texto) {
+      let html = texto
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/^### (.*$)/gim, '<h3>$1</h3>')
+        .replace(/^## (.*$)/gim, '<h2>$1</h2>')
+        .replace(/^# (.*$)/gim, '<h1>$1</h1>')
+        .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+        .replace(/\*(.*?)\*/g, '<em>$1</em>')
+        .replace(/`([^`]+)`/g, '<code>$1</code>')
+        .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
+        .replace(/^\s*[-*]\s+(.*)$/gim, '<li>$1</li>')
+        .replace(/\n/g, '<br>');
+      return html;
+    }
+
+
     async function cargarMods() {
       try {
         const res = await fetch('./status.json?t=' + Date.now());
@@ -64,7 +82,7 @@
             ${mod.readme ? `
               <details>
                 <summary>📖 Ver resumen (README)</summary>
-                <div class="readme-body">${marked.parse(mod.readme)}</div>
+                <div class="readme-body">${renderizarReadme(mod.readme)}</div>
               </details>
             ` : ''}
           </div>
@@ -74,6 +92,11 @@
       }
     }
     cargarMods();
+    setInterval(cargarMods, 30000);
+  </script>
+</body>
+</html>
+
     setInterval(cargarMods, 30000);
   </script>
 </body>
