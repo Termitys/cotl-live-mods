@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cult of the Lamb - Mods en Vivo</title>
+  <title>Cult of the Lamb - My Mods!</title>
   <style>
     body { background: #120d0d; color: #f4e8d1; font-family: system-ui, sans-serif; display: flex; justify-content: center; padding: 30px 15px; margin: 0; }
     .card { background: #1e1515; border: 2px solid #c92a2a; border-radius: 12px; max-width: 600px; width: 100%; padding: 24px; box-shadow: 0 8px 30px rgba(0,0,0,0.6); }
@@ -20,9 +20,14 @@
     .btn-dl:hover { background: #e03131; }
     details { margin-top: 8px; background: #181010; padding: 8px 10px; border-radius: 5px; border: 1px solid #3a2828; }
     summary { cursor: pointer; font-size: 0.85rem; color: #ff8787; font-weight: bold; }
-    pre { white-space: pre-wrap; font-family: inherit; font-size: 0.82rem; color: #ced4da; margin: 8px 0 0 0; line-height: 1.4; }
+    .readme-body { font-size: 0.85rem; color: #ced4da; margin-top: 8px; line-height: 1.5; overflow-x: auto; }
+.readme-body h1, .readme-body h2, .readme-body h3 { color: #ff8787; font-size: 1rem; margin: 10px 0 5px 0; }
+.readme-body ul { padding-left: 20px; margin: 5px 0; }
+.readme-body code { background: #120d0d; padding: 2px 5px; border-radius: 4px; color: #ffa8a8; }
+.readme-body a { color: #ff6b6b; }
   </style>
 </head>
+  <script src="https://jsdelivr.net"></script>
 <body>
   <div class="card">
     <h1>🐑 Alabado sea el Cordero</h1>
@@ -59,7 +64,7 @@
             ${mod.readme ? `
               <details>
                 <summary>📖 Ver resumen (README)</summary>
-                <pre>${mod.readme.replace(/</g, '&lt;')}</pre>
+                <div class="readme-body">${marked.parse(mod.readme)}</div>
               </details>
             ` : ''}
           </div>
