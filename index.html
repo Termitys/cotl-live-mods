@@ -5,22 +5,31 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cult of the Lamb - Mods en Vivo</title>
   <style>
-    body { background: #120d0d; color: #f4e8d1; font-family: sans-serif; display: flex; justify-content: center; padding: 30px 15px; }
-    .card { background: #1e1515; border: 2px solid #c92a2a; border-radius: 12px; max-width: 450px; width: 100%; padding: 24px; }
-    h1 { color: #ff4d4d; font-size: 1.4rem; margin-top: 0; text-align: center; }
-    .status { text-align: center; padding: 8px; border-radius: 6px; font-weight: bold; margin-bottom: 18px; }
+    body { background: #120d0d; color: #f4e8d1; font-family: system-ui, sans-serif; display: flex; justify-content: center; padding: 30px 15px; margin: 0; }
+    .card { background: #1e1515; border: 2px solid #c92a2a; border-radius: 12px; max-width: 600px; width: 100%; padding: 24px; box-shadow: 0 8px 30px rgba(0,0,0,0.6); }
+    h1 { color: #ff4d4d; font-size: 1.5rem; margin-top: 0; text-align: center; }
+    .status { text-align: center; padding: 10px; border-radius: 8px; font-weight: bold; margin-bottom: 20px; }
     .online { background: rgba(43, 138, 62, 0.25); color: #69db7c; border: 1px solid #2b8a3e; }
     .offline { background: rgba(134, 142, 150, 0.2); color: #adb5bd; border: 1px solid #495057; }
-    ul { list-style: none; padding: 0; margin: 0; }
-    li { background: #291d1d; margin: 6px 0; padding: 10px 14px; border-left: 4px solid #c92a2a; border-radius: 4px; }
+    .mod-item { background: #291d1d; margin: 12px 0; padding: 14px 16px; border-left: 4px solid #c92a2a; border-radius: 6px; }
+    .mod-header { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .mod-title { font-weight: bold; font-size: 1.05rem; color: #fff; }
+    .mod-ver { font-size: 0.8rem; color: #adb5bd; margin-left: 6px; }
+    .mod-desc { font-size: 0.9rem; color: #d0c4b0; margin: 8px 0; }
+    .btn-dl { background: #c92a2a; color: #fff; text-decoration: none; padding: 6px 12px; border-radius: 5px; font-size: 0.85rem; font-weight: bold; }
+    .btn-dl:hover { background: #e03131; }
+    details { margin-top: 8px; background: #181010; padding: 8px 10px; border-radius: 5px; border: 1px solid #3a2828; }
+    summary { cursor: pointer; font-size: 0.85rem; color: #ff8787; font-weight: bold; }
+    pre { white-space: pre-wrap; font-family: inherit; font-size: 0.82rem; color: #ced4da; margin: 8px 0 0 0; line-height: 1.4; }
   </style>
 </head>
 <body>
   <div class="card">
     <h1>🐑 Alabado sea el Cordero</h1>
     <div id="estado" class="status offline">Cargando estado...</div>
-    <ul id="lista-mods"></ul>
+    <div id="lista-mods"></div>
   </div>
+
   <script>
     async function cargarMods() {
       try {
@@ -28,6 +37,7 @@
         const data = await res.json();
         const estadoEl = document.getElementById('estado');
         const listaEl = document.getElementById('lista-mods');
+
         if (data.jugando) {
           estadoEl.className = 'status online';
           estadoEl.textContent = `🟢 Jugando ahora (${data.totalMods} mods activos)`;
@@ -35,7 +45,25 @@
           estadoEl.className = 'status offline';
           estadoEl.textContent = '⚫ Desconectado (Última sesión)';
         }
-        listaEl.innerHTML = data.mods.map(mod => `<li>⚔️ ${mod}</li>`).join('');
+
+        listaEl.innerHTML = data.mods.map(mod => `
+          <div class="mod-item">
+            <div class="mod-header">
+              <div>
+                <span class="mod-title">⚔️ ${mod.nombre}</span>
+                ${mod.version ? `<span class="mod-ver">v${mod.version}</span>` : ''}
+              </div>
+              ${mod.url ? `<a class="btn-dl" href="${mod.url}" target="_blank" rel="noopener">Descargar</a>` : ''}
+            </div>
+            ${mod.descripcion ? `<div class="mod-desc">${mod.descripcion}</div>` : ''}
+            ${mod.readme ? `
+              <details>
+                <summary>📖 Ver resumen (README)</summary>
+                <pre>${mod.readme.replace(/</g, '&lt;')}</pre>
+              </details>
+            ` : ''}
+          </div>
+        `).join('');
       } catch (e) {
         document.getElementById('estado').textContent = 'Aún no hay sesión registrada.';
       }
