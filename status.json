@@ -1,7 +1,23 @@
 {
   "jugando": true,
-  "totalMods": 1,
+  "totalMods": 17,
   "mods": [
-    "Sin mods detectados"
+    "BishopsUniqueTraits",
+    "DemonSummonSelector",
+    "FollowerDrag",
+    "FollowerTraitTree",
+    "PlayableBishops",
+    "CotlMiniMods",
+    "SuperchargedFollowers",
+    "SuperchargedTarotsUA",
+    "COTLMP - Enemy Spawn Scaling",
+    "COTLMP - Knucklebones Co-op",
+    "COTLMP - Multiplayer Expansion",
+    "COTLMP - Room Size Scaling",
+    "COTLMP - Tarot Addon",
+    "ConfigurationManager",
+    "CultOfQoL",
+    "Rebirth",
+    "FollowerTalk"
   ]
 }
