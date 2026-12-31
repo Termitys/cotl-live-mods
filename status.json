@@ -6,42 +6,42 @@
       "nombre": "BishopsUniqueTraits",
       "version": "1.0.8",
       "descripcion": "Adds 14 unique traits for unique followers with custom icons and names/descriptions in five languages.",
-      "url": "https://thunderstore.io{autor}/BishopsUniqueTraits/",
+      "url": "https://thunderstore.io/c/cult-of-the-lamb/p/Altyx/BishopsUniqueTraits/",
       "readme": "# BishopsUniqueTraits\n\n**BishopsUniqueTraits** adds 12 custom traits for the bishops and special followers of *Cult of the Lamb*, with custom icons and localized names and descriptions.\n\n## Features\n\n- 12 custom traits with individual icons.\n- Trait names and descriptions available in **Spanish, English, French, Italian, and German**. The game language is detected automatically; Spanish is used as the fallback if the language cannot be detected or is unsupported.\n- Traits and effects themed around Leshy, Heket, Kallamar, Shamura, The One Who Waits, and Ygnya.\n\n## Custom traits\n\n- **Leshy:** Chaotic, Childlike.\n- **Heket:** Insatiable Hunger, Angry Drunk.\n- **Kallamar:** Compromised Immunity, Confident Drunk.\n- **Shamura:** Forgetful, Scribe, Spider Silk.\n- **The One Who Waits:** Repentant.\n- **Ygnya:** Mother of the Flock, Rotten Heart.\n- **Hagar:** Unforgivable, Damed.\n\n## Requirements\n\n- Cult of the Lamb.\n- BepInExPack for Cult of the Lamb.\n- COTL_API.\n\nInstall the dependencies through Thunderstore Mod Manager or r2modman where possible.\n\n## Installation\n\n### Mod manager\n\nFind **BishopsUniqueTraits** on Thunderstore and install it with its required dependencies.\n\n### Manual installation\n\n1. Install BepInExPack for Cult of the Lamb and COTL_API.\n2. Place the plugin folder, including `BishopsUniqueTraits.dll` and its `Assets/Traits` directory, under `Cult of the Lamb/BepInEx/plugins/BishopsUniqueTraits/`.\n3. Launch the game and check the BepInEx log if the plugin does not loa"
     },
     {
       "nombre": "DemonSummonSelector",
       "version": "0.4.0",
       "descripcion": "Adds a selector for choosing the demon archetype used by the Summoning Portal in Cult of the Lamb.",
-      "url": "https://thunderstore.io{autor}/DemonSummonSelector/",
+      "url": "https://thunderstore.io/c/cult-of-the-lamb/p/cotl/DemonSummonSelector/",
       "readme": "# Demon Summon Selector\n\nDemon Summon Selector adds a simple selector to the Summoning Portal conversion screen, letting you choose which demon archetype a follower becomes instead of being locked to the default result.\n\n## Features\n\n- Select between available demon forms before conversion\n- Change the resulting demon archetype directly from the Summoning Portal UI\n- Keeps the normal follower-to-demon conversion flow intact\n\n## Installation\n\nInstall with a Thunderstore-compatible mod manager, or place `DemonSummonSelector.dll` in your Cult of the Lamb `BepInEx/plugins` folder.\n\nRequires **BepInExPack for Cult of the Lamb**.\n"
     },
     {
       "nombre": "FollowerDrag",
       "version": "0.4.0",
       "descripcion": "Lets you click and drag followers to reposition them in Cult of the Lamb.",
-      "url": "https://thunderstore.io{autor}/FollowerDrag/",
+      "url": "https://thunderstore.io/c/cult-of-the-lamb/p/cotl/FollowerDrag/",
       "readme": "# Follower Drag\n\nFollower Drag is a Cult of the Lamb mod that lets you click and drag followers to reposition them.\n\n## Features\n\n- Grab a follower directly with the cursor\n- Drag them to a new location\n- Drop them where you want them\n\n## Installation\n\n1. Install **BepInExPack for Cult of the Lamb**.\n2. Install this mod with a Thunderstore-compatible mod manager, or extract this package into your game folder.\n3. Launch the game.\n\n## Notes\n\n- Packaged for Thunderstore.\n- If you use other follower interaction mods, test compatibility in a separate profile first.\n"
     },
     {
       "nombre": "FollowerTraitTree",
       "version": "0.5.3",
       "descripcion": "Turns the Gem Tree into a follower trait manager for directly adding and removing follower traits.",
-      "url": "https://thunderstore.io{autor}/FollowerTraitTree/",
+      "url": "https://thunderstore.io/c/cult-of-the-lamb/p/cotl/FollowerTraitTree/",
       "readme": "# Follower Trait Tree\n\nFollower Trait Tree turns the Gem Tree into a dedicated follower trait management station in Cult of the Lamb.\n\n## Features\n\n- Use the Gem Tree to manage follower traits directly\n- Select a follower and view their available traits\n- Add or remove traits through the custom trait-management interface\n- Designed to work with controller-friendly interaction\n\n## How to Use\n\n1. Approach the Gem Tree in your cult.\n2. Use its interaction prompt to open the follower trait manager.\n3. Select the follower you want to edit.\n4. Add or remove traits as desired.\n\n## Installation\n\n1. Install **BepInExPack for Cult of the Lamb**.\n2. Install this package with a Thunderstore-compatible mod manager, or extract it into your Cult of the Lamb game folder.\n3. Launch the game.\n\n## Notes\n\nThis mod changes the Gem Tree into a utility for direct follower trait management. Mods that also alter the Gem Tree or follower trait systems may conflict.\n"
     },
     {
       "nombre": "PlayableBishops",
       "version": "0.7.52",
       "descripcion": "Play as the Bishops in Cult of the Lamb.",
-      "url": "https://thunderstore.io{autor}/PlayableBishops/",
+      "url": "https://thunderstore.io/c/cult-of-the-lamb/p/cotl/PlayableBishops/",
       "readme": "# PlayableBishops\n\nPlay as the Bishops in **Cult of the Lamb**.\n\n## Included files\n\n- `manifest.json`\n- `README.md`\n- `icon.png`\n- `plugins/PlayableBishops.dll`\n\n## Installation\n\nInstall with Thunderstore Mod Manager or place the contents of this package into your game's BepInEx folder so that the DLL ends up at:\n\n`BepInEx/plugins/PlayableBishops.dll`\n"
     },
     {
       "nombre": "COTLMP 8 Player Expansion",
       "version": "2.36.0",
       "descripcion": "Experimental local co-op expansion for up to 8 players, with scalable combat, dynamic camera, independent co-op interactions, per-player tarot choices and transition voting.",
-      "url": "https://thunderstore.io{autor}/COTLMP_8_Player_Expansion/",
+      "url": "https://thunderstore.io/c/cult-of-the-lamb/p/KOMods/COTLMP_8_Player_Expansion/",
       "readme": "# COTLMP 8 Player Expansion\n\nAn **experimental beta** that expands *Cult of the Lamb* local co-op to as many as eight players.\n\nThis is local multiplayer only. Online multiplayer is not included.\n\n## Main features\n\n- Up to eight local players with separate controllers.\n- Compact spawn placement around the main Lamb, including corrected positions for players 7 and 8.\n- Additional player indicators, colours and HUD support.\n- Dynamic camera zoom designed to keep the full group visible.\n- Enemy quantity and health balancing for larger groups.\n- `8P DIFFICULTY` selector in the pause menu.\n- Independent follower conversations, cooking and repair overlays so one player does not stop everybody else.\n- A larger single-user kitchen menu with transparent non-essential backgrounds.\n- Multiple players can collect, mine, chop and build simultaneously.\n- Every active player chooses their own tarot card.\n- Co-op Knucklebones with one active player per turn.\n- Door and building-entry voting with a compact Cult-style panel.\n- Players disappear after entering a selected door and return only if `DENY` wins.\n- Locked combat doors return clipped or misplaced players beside a safe teammate.\n- Temple and conversation softlock recovery.\n- Automatic weapon and curse/special recovery after 20 seconds in the dungeon entrance.\n- Experimental vJoy support.\n\n## Controls and safety\n\n- Open the pause menu and choose **Add Player** to connect more players.\n- During an entry vote, use **RT / Heavy Attack** to"
     },
     {
