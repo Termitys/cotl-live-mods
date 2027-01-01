@@ -1,6 +1,6 @@
 {
   "jugando": false,
-  "totalMods": 7,
+  "totalMods": 12,
   "mods": [
     {
       "nombre": "BishopsUniqueTraits",
@@ -31,6 +31,13 @@
       "readme": "# Follower Trait Tree\n\nFollower Trait Tree turns the Gem Tree into a dedicated follower trait management station in Cult of the Lamb.\n\n## Features\n\n- Use the Gem Tree to manage follower traits directly\n- Select a follower and view their available traits\n- Add or remove traits through the custom trait-management interface\n- Designed to work with controller-friendly interaction\n\n## How to Use\n\n1. Approach the Gem Tree in your cult.\n2. Use its interaction prompt to open the follower trait manager.\n3. Select the follower you want to edit.\n4. Add or remove traits as desired.\n\n## Installation\n\n1. Install **BepInExPack for Cult of the Lamb**.\n2. Install this package with a Thunderstore-compatible mod manager, or extract it into your Cult of the Lamb game folder.\n3. Launch the game.\n\n## Notes\n\nThis mod changes the Gem Tree into a utility for direct follower trait management. Mods that also alter the Gem Tree or follower trait systems may conflict.\n"
     },
     {
+      "nombre": "COTL JSONLoader",
+      "version": "0.1.1",
+      "descripcion": "Lets you easily mod Cult of the Lamb using JSON files and the COTL API!",
+      "url": "https://github.com/KBMackenzie/COTL_JSONLoader",
+      "readme": "A Cult of the Lamb modding API that lets you create mods using JSON and the COTL API, without the need for any coding or coding knowledge.\n\nThis mod is currently in **beta**. If you find any bugs, please contact me in the [Cult of the Lamb Modding Server](https://discord.gg/jZ2DytX3TX).\n\n## Installation\nThis mod’s only dependencies are BepInEx .\n\n#### Installation (Mod Manager)\n1. Download and install [r2modman](https://thunderstore.io/package/ebkr/r2modman/) or the [Thunderstore Mod Manager](https://www.overwolf.com/app/Thunderstore-Thunderstore_Mod_Manager).\n2. Install this mod and all of its dependencies with the help of the mod manager! \n\n#### Installation (Manual)\n1. Download and install [BepInExPack CultOfTheLamb](https://cult-of-the-lamb.thunderstore.io/package/BepInEx/BepInExPack_CultOfTheLamb/) and the [COTL API](https://cult-of-the-lamb.thunderstore.io/package/xhayper/COTL_API/).\n3. Place the contents of **\"COTL_JSONLoader.zip\"** in its own folder within the BepInEx/plugins folder.\n\n## How To Use\nYou can create JSON files to use with this mod with any text editor (even Notepad!). Aside from that, all you need to do is follow the guides and **name your JSON files properly**.  \n\nA JSON file for a custom Follower skin, for example, should have its name ending in `_follower.json`. A wrong name will make this mod ignore your file.\n\nYour JSON files, along with the images you use, should be placed inside of the BepInEx/plugins folder in order for this mod to find them.\n\n##"
+    },
+    {
       "nombre": "COTLMP 8 Player Expansion",
       "version": "2.36.0",
       "descripcion": "Experimental local co-op expansion for up to 8 players, with scalable combat, dynamic camera, independent co-op interactions, per-player tarot choices and transition voting.",
@@ -50,6 +57,34 @@
       "descripcion": "Stop micromanaging your cult. Mass follower commands, auto-loot from structures, adjustable game speed, extended mine lifespans, customizable radii, and dozens of quality-of-life improvements.",
       "url": "https://www.nexusmods.com/cultofthelamb/mods/1?tab=description",
       "readme": "![QoL Logo](https://i.ibb.co/5W3HT7j/nexus-main-logo.png)\r\n\r\n## Features\r\n\r\n### Menu & UI\r\n- Remove menu clutter (Discord, bug report, Twitch buttons)\r\n- Remove pause menu buttons (Help, Twitch, Photo Mode)\r\n- Hide main menu ads\r\n- Toggle main menu dark mode glitch effect\r\n- Hide New Game button when saves exist\r\n- Hide all notifications (with option to allow critical ones like deaths)\r\n- Suppress notification flood on save load\r\n\r\n### Saves\r\n- Auto-load into a specific save slot on game start\r\n- Save on quit to desktop/menu\r\n- Quick save keybind\r\n\r\n### Gameplay\r\n- Easy fishing (auto-reel, no button mashing)\r\n- Prevent game over when at zero followers\r\n\r\n### Rituals\r\n- Fast rituals and sermons (adjustable speed multiplier, 1.5x to 10x)\r\n- Reverse Ritual of Enrichment nerf (coins scale with follower level)\r\n- Customise ritual cooldowns\r\n- Customise ritual costs (increase or decrease material requirements)\r\n- Set the faith change from Gluttony of Cannibals for cults with the Cannibal trait (remove the penalty or gain faith instead)\r\n\r\n### Combat & Movement\r\n- Modify run, dodge, and lunge speeds\r\n- Exclude dungeons or combat from run speed boost\r\n- Modify base damage multiplier\r\n- Reverse Golden Fleece damage cap (patch 1.0.13)\r\n- Customise Golden Fleece damage multiplier\r\n\r\n### Game Speed\r\n- Manipulate game speed with keybinds (up to 5x)\r\n- Use large speed steps (1x, 2x, 3x) instead of fine 0.25x increments\r\n- Slow down time (make days longer)\r\n- Speed up Knucklebones animation"
+    },
+    {
+      "nombre": "Boss Skins-26-1-0-1-1723524512.zip",
+      "version": "0.0.0",
+      "descripcion": "",
+      "url": "https://thunderstore.io/c/cult-of-the-lamb/p/Unknown/Boss Skins/",
+      "readme": ""
+    },
+    {
+      "nombre": "CotL Custom Spine Loader 49 1.1.1 2026-07-17T04-09Z yopWgdHtJ.zip",
+      "version": "0.0.0",
+      "descripcion": "",
+      "url": "https://thunderstore.io/c/cult-of-the-lamb/p/Unknown/CotL Custom Spine Loader 49 1.1.1 2026/",
+      "readme": ""
+    },
+    {
+      "nombre": "DedicatedJobs-40-2-1770506717.zip",
+      "version": "0.0.0",
+      "descripcion": "",
+      "url": "https://thunderstore.io/c/cult-of-the-lamb/p/Unknown/DedicatedJobs/",
+      "readme": ""
+    },
+    {
+      "nombre": "DevilsPerformancePack BetaTest 113 1.1.2-BetaTest 2026-08-15T01-37Z amUqe16aA.zip",
+      "version": "0.0.0",
+      "descripcion": "",
+      "url": "https://thunderstore.io/c/cult-of-the-lamb/p/Unknown/DevilsPerformancePack BetaTest 113 1.1.2/",
+      "readme": ""
     }
   ]
 }
